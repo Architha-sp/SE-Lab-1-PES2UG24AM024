@@ -1,0 +1,128 @@
+<svg viewBox="0 0 1200 780" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="780" fill="#ffffff"/>
+
+  <!-- System boundary -->
+  <rect x="230" y="40" width="740" height="700" rx="6" fill="#ffffff" stroke="#2c3e50" stroke-width="2"/>
+  <text x="600" y="70" text-anchor="middle" font-size="20" font-weight="bold" fill="#2c3e50">EV Charging Station Reservation System</text>
+
+  <!-- Arrow marker defs -->
+  <defs>
+    <marker id="openArrow" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10" fill="none" stroke="#2c3e50" stroke-width="1.5"/>
+    </marker>
+    <marker id="solidArrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#2c3e50"/>
+    </marker>
+  </defs>
+
+  <!-- ===== Actors ===== -->
+  <!-- EV Driver (left) -->
+  <g id="driver">
+    <circle cx="90" cy="150" r="14" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="90" y1="164" x2="90" y2="210" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="60" y1="180" x2="120" y2="180" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="90" y1="210" x2="65" y2="250" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="90" y1="210" x2="115" y2="250" stroke="#1a1a1a" stroke-width="2"/>
+    <text x="90" y="270" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a1a">EV Driver</text>
+  </g>
+
+  <!-- Station Operator (left, lower) -->
+  <g id="operator">
+    <circle cx="90" cy="470" r="14" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="90" y1="484" x2="90" y2="530" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="60" y1="500" x2="120" y2="500" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="90" y1="530" x2="65" y2="570" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="90" y1="530" x2="115" y2="570" stroke="#1a1a1a" stroke-width="2"/>
+    <text x="90" y="590" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a1a">Station Operator</text>
+  </g>
+
+  <!-- Payment Gateway (right, external secondary actor) -->
+  <g id="paymentgw">
+    <circle cx="1110" cy="360" r="14" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="1110" y1="374" x2="1110" y2="420" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="1080" y1="390" x2="1140" y2="390" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="1110" y1="420" x2="1085" y2="460" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="1110" y1="420" x2="1135" y2="460" stroke="#1a1a1a" stroke-width="2"/>
+    <text x="1110" y="480" text-anchor="middle" font-size="14" font-weight="bold" fill="#1a1a1a">Payment</text>
+    <text x="1110" y="497" text-anchor="middle" font-size="14" font-weight="bold" fill="#1a1a1a">Gateway</text>
+  </g>
+
+  <!-- ===== Use Case ovals ===== -->
+  <!-- Search Charging Stations -->
+  <ellipse cx="420" cy="120" rx="130" ry="38" fill="#eaf2fb" stroke="#2c3e50" stroke-width="1.8"/>
+  <text x="420" y="125" text-anchor="middle" font-size="14" fill="#1a1a1a">Search Charging Stations</text>
+
+  <!-- Reserve Charging Slot -->
+  <ellipse cx="420" cy="230" rx="130" ry="38" fill="#eaf2fb" stroke="#2c3e50" stroke-width="1.8"/>
+  <text x="420" y="235" text-anchor="middle" font-size="14" fill="#1a1a1a">Reserve Charging Slot</text>
+
+  <!-- Authenticate User -->
+  <ellipse cx="650" cy="120" rx="120" ry="34" fill="#eaf2fb" stroke="#2c3e50" stroke-width="1.8"/>
+  <text x="650" y="125" text-anchor="middle" font-size="14" fill="#1a1a1a">Authenticate User</text>
+
+  <!-- Match Vehicle Connector Type -->
+  <ellipse cx="700" cy="230" rx="145" ry="38" fill="#eaf2fb" stroke="#2c3e50" stroke-width="1.8"/>
+  <text x="700" y="235" text-anchor="middle" font-size="14" fill="#1a1a1a">Match Vehicle Connector Type</text>
+
+  <!-- Calculate Dynamic Power Rate -->
+  <ellipse cx="700" cy="330" rx="145" ry="38" fill="#eaf2fb" stroke="#2c3e50" stroke-width="1.8"/>
+  <text x="700" y="335" text-anchor="middle" font-size="14" fill="#1a1a1a">Calculate Dynamic Power Rate</text>
+
+  <!-- Apply No-Show Penalty -->
+  <ellipse cx="420" cy="420" rx="130" ry="38" fill="#fdecec" stroke="#a83232" stroke-width="1.8"/>
+  <text x="420" y="425" text-anchor="middle" font-size="14" fill="#1a1a1a">Apply No-Show Penalty</text>
+
+  <!-- Make Payment -->
+  <ellipse cx="700" cy="430" rx="120" ry="38" fill="#eaf2fb" stroke="#2c3e50" stroke-width="1.8"/>
+  <text x="700" y="435" text-anchor="middle" font-size="14" fill="#1a1a1a">Make Payment</text>
+
+  <!-- Cancel Reservation -->
+  <ellipse cx="420" cy="530" rx="130" ry="38" fill="#eaf2fb" stroke="#2c3e50" stroke-width="1.8"/>
+  <text x="420" y="535" text-anchor="middle" font-size="14" fill="#1a1a1a">Cancel Reservation</text>
+
+  <!-- Manage Charger Availability -->
+  <ellipse cx="420" cy="650" rx="150" ry="38" fill="#eaf6ec" stroke="#2c3e50" stroke-width="1.8"/>
+  <text x="420" y="655" text-anchor="middle" font-size="14" fill="#1a1a1a">Manage Charger Availability</text>
+
+  <!-- Configure Pricing Rules -->
+  <ellipse cx="700" cy="650" rx="140" ry="38" fill="#eaf6ec" stroke="#2c3e50" stroke-width="1.8"/>
+  <text x="700" y="655" text-anchor="middle" font-size="14" fill="#1a1a1a">Configure Pricing Rules</text>
+
+  <!-- ===== Actor - Use Case associations (plain lines) ===== -->
+  <line x1="118" y1="150" x2="290" y2="125" stroke="#1a1a1a" stroke-width="1.5"/>
+  <line x1="118" y1="160" x2="290" y2="225" stroke="#1a1a1a" stroke-width="1.5"/>
+  <line x1="118" y1="170" x2="292" y2="420" stroke="#1a1a1a" stroke-width="1.5"/>
+  <line x1="118" y1="175" x2="292" y2="525" stroke="#1a1a1a" stroke-width="1.5"/>
+
+  <line x1="118" y1="465" x2="272" y2="650" stroke="#1a1a1a" stroke-width="1.5"/>
+  <line x1="118" y1="460" x2="562" y2="650" stroke="#1a1a1a" stroke-width="1.5"/>
+
+  <line x1="1096" y1="365" x2="820" y2="330" stroke="#1a1a1a" stroke-width="1.5"/>
+  <line x1="1096" y1="370" x2="820" y2="430" stroke="#1a1a1a" stroke-width="1.5"/>
+
+  <!-- ===== include relationships (dashed, open arrow, pointing to included use case) ===== -->
+  <line x1="500" y1="205" x2="600" y2="190" stroke="#2c3e50" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#openArrow)"/>
+  <text x="565" y="180" text-anchor="middle" font-size="12" font-style="italic" fill="#2c3e50">&#171;include&#187;</text>
+
+  <line x1="530" y1="255" x2="590" y2="300" stroke="#2c3e50" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#openArrow)"/>
+  <text x="605" y="270" text-anchor="middle" font-size="12" font-style="italic" fill="#2c3e50">&#171;include&#187;</text>
+
+  <line x1="540" y1="250" x2="600" y2="400" stroke="#2c3e50" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#openArrow)"/>
+  <text x="640" y="330" text-anchor="middle" font-size="12" font-style="italic" fill="#2c3e50" transform="rotate(66 640 330)"> </text>
+  <text x="605" y="345" text-anchor="middle" font-size="12" font-style="italic" fill="#2c3e50">&#171;include&#187;</text>
+
+  <!-- Make Payment include Authenticate User (routed around the right side to avoid crossing other ovals) -->
+  <path d="M812,405 C900,370 900,160 745,138" fill="none" stroke="#2c3e50" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#openArrow)"/>
+  <text x="905" y="270" text-anchor="middle" font-size="12" font-style="italic" fill="#2c3e50" transform="rotate(90 905 270)">&#171;include&#187;</text>
+
+  <!-- ===== extend relationship (dashed, open arrow, pointing to base use case) ===== -->
+  <line x1="420" y1="382" x2="420" y2="268" stroke="#a83232" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#openArrow)"/>
+  <text x="500" y="325" text-anchor="middle" font-size="12" font-style="italic" fill="#a83232">&#171;extend&#187;</text>
+
+  <!-- Cancel Reservation - association to Reserve Charging Slot conceptually (plain relation not required) -->
+
+  <!-- Legend -->
+  <rect x="245" y="700" width="700" height="30" fill="none"/>
+  <text x="255" y="720" font-size="12" fill="#555555">Legend: solid line = association &#8226; dashed arrow = &#171;include&#187;/&#171;extend&#187; dependency &#8226; red oval = extension use case</text>
+
+</svg>
